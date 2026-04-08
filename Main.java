@@ -21,5 +21,12 @@ class Main {
 
         System.out.println("*********method3***********");
         System.out.println("a+b=" + sum + ". a-b=" + diff + ".  a*b=" + multiply + ".  a-b=" + divide);
+
+        System.out.println("*****INCREMENT **********");
+        System.out.println(". INCREMENTING A. " + (++a));
+        System.out.println(". INCREMENTING A. " + (a++));
+
+        System.out.println("********dicrement*********");
+        System.out.println("dicrementing A. " + (a--));
     }
 }
